@@ -49,7 +49,7 @@ has been polling the empty jack with fillers and getting no reply.
    ...
  38400.120   25.00  C 19c0 d0  S 0043 b0    9C=0
  38425.120   25.00  C 0100 58  S 0043 b0    filler
- 38450.120   25.00  C 08a0 91  S 0043 b0    8A=0   beside the dial pad: 8A 88 86 84 82, then 89 87 85 83 81
+ 38450.120   25.00  C 08a0 91  S 0043 b0    8A=0   above the dial pad: 8A 88 86 84 82, then 89 87 85 83 81
  38475.118   25.00  C 0100 58  S 0043 b0    filler
  38500.118   25.00  C 0880 f5  S 0043 b0    88=0
 ```

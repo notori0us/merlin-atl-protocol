@@ -60,7 +60,7 @@ KEYS = {
     0x4A: "7", 0x52: "8", 0x5A: "9", 0x4B: "*", 0x53: "0", 0x5B: "#",
     0x4C: "Speaker", 0x4D: "Message", 0x4E: "Recall",
     0x62: "Transfer", 0x63: "Hold", 0x6A: "Conference", 0x6B: "Drop",
-    # buttons with lamps, beside the dial pad: key code -> lamp address
+    # buttons with lamps, above the dial pad: key code -> lamp address
     0x69: "button 81", 0x61: "button 82", 0x68: "button 83", 0x60: "button 84",
     0x78: "button 85", 0x70: "button 86", 0x79: "button 87", 0x71: "button 88",
     0x7A: "button 89", 0x72: "button 8A",

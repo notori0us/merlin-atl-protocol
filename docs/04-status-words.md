@@ -75,7 +75,7 @@ key matrix (**inferred**).
 Each cell is **key code → lamp address**. The tables are laid out like the phone: top
 row of the table is the top button. The 10-button sets have only the first table.
 
-Beside the dial pad (all models):
+Above the dial pad (all models):
 
 | Column 1 | Column 2 |
 |---|---|
@@ -103,12 +103,12 @@ The two 12-button columns of a 34-button set:
 | `64` → `91` | `7C` → `A1` |
 
 All the key codes are measured. The lamp addresses follow a simple rule: within a column
-they count up from the bottom button, and beside the dial pad odd addresses are column 1
+they count up from the bottom button, and above the dial pad odd addresses are column 1
 and even ones column 2. Fourteen of the addresses have never been seen lit (`84`, `91`,
 `92`, `A2` to `AC`), so those rest on the rule (**inferred**).
 
 What a button *does* is not part of the protocol. The control unit decides. On a 410
-with factory settings the bottom two beside the dial pad are Intercom (`81`, `82`) and
+with factory settings the bottom two above the dial pad are Intercom (`81`, `82`) and
 the four above them in column 1 are Lines A to D (`83`, `85`, `87`, `89`). On the
 attendant's 34-button phone the 12-button columns are mostly one-touch buttons for the
 other stations (AT&T calls them Auto Dial buttons).

@@ -33,7 +33,7 @@ with the phase bit set, `0x1836`. They are the same command.
 | `18` | [Loudspeaker control](#address-18-the-loudspeaker) |
 | `19` | Always 0, sent in every scan. No known job (**unknown**) |
 | `80`, `90`, `A0` | Value 0, once each when a phone attaches and on entering program mode, just before all lamps are resent. Probably "clear this lamp block" (**inferred**) |
-| `81`-`8A` | Lamps of the ten buttons beside the dial pad (every model) |
+| `81`-`8A` | Lamps of the ten buttons above the dial pad (every model) |
 | `8E` | Speakerphone lamp: 1 = on |
 | `8F` | Message lamp: 1 = lit (**seen once**) |
 | `91`-`9C` | Lamps of the first 12-button column (34-button sets). Some are **inferred**, see the [key and lamp map](04-status-words.md#buttons-with-lamps) |
@@ -106,6 +106,10 @@ The word is static. The phone makes the flashing itself.
 | `F` | 0.5 s on, 0.5 s off | 0.5 s on, 0.5 s off, lit while red is dark | Your line with another phone bridged on. The look is **seen once** |
 | `7` | ? | ? | A step of 25 to 100 ms when Hold or Transfer is pressed. Look **unknown**, perhaps red + wink |
 | `9`, `B`, `C`, `E` | | | Never sent. **Unknown** |
+
+Two seconds of each value. Slow flashes follow the phase bit:
+
+![Timing of the red and green LED for each lamp value](../images/lamp-values.svg)
 
 There is some structure: adding 2 to a green pattern adds steady red (`1`→`3`, `4`→`6`,
 `8`→`A`). `C` to `F` seem to be a family of their own.

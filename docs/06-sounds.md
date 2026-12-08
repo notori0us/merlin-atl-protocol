@@ -46,6 +46,10 @@ first half. The ring choice fills the second half as three slots of 0.2 s.
  03     │ ·  ·  ·  ·  ·  ·  ·  ·│  by ring choice                │   program reminder
 ```
 
+Some codes drawn to scale:
+
+![Ring patterns of seven alert codes on a 1.2 second time axis](../images/ring-patterns.svg)
+
 Type `17` sounds M for the first 0.2 s only. The frame is measured for the recorded
 codes and **inferred** as a general rule.
 

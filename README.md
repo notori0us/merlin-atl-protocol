@@ -2,15 +2,15 @@
 
 This repository contains the ongoing results of a "black box" reverse engineering effort for an AT&T (later Lucent or Avaya) MERLIN telephone. As of writing, that's around 120+ captures and hundreds of thousands of frames.
 
-To achieve this, I've used 4 different models of voice terminal, connected to a MERLIN 410 base unit.
+To achieve this, I've used 4 different models of voice terminal, connected to a MERLIN 410 base unit with Feature Package 2. The later MLX (MERLIN Legend) and 4400 (Magix) phones use other protocols and are not covered.
 
 ![Scope trace of one poll: a 24-bit control frame, a 98 microsecond gap, a 24-bit status frame](images/one-poll.svg)
 
 Overall, the signaling protocol is quite simple:
 1. Every 25 ms the control unit sends the phone a 16-bit control word and the phone
 answers with a 16-bit status word.
-2. The control word sets a lamp, switches the loudspeaker or sounds a ring.
-3. The status word reports the hook switch, the T/P switch, and the key that is down.
+2. **The control unit sends a Control Word:** This can set a lamp, switch the speaker on, or sound a ring.
+3. **The voice terminal replies with a Status Word:** This reports the hook switch, the T/P switch, and the key that is being pressed.
 
 This means MERLIN classic phones have the following properties worth knowing:
 1. All call logic is in the control unit.
@@ -19,6 +19,7 @@ This means MERLIN classic phones have the following properties worth knowing:
 4. The voice terminal is essentially stateless.
 
 Here's a breakdown of the pins:
+
 | | |
 |---|---|
 | Jack | 8 pins: 1-2 data, 3 = -48 V, 6 = ground, 4-5 speech, 7-8 paging audio |
@@ -44,10 +45,11 @@ Here's a breakdown of the pins:
 
 ## AI Disclosure
 
-This was a... tedious exercise. AI tooling was used extensively in scenario modeling and data collection. Manual verification was done in many situations, but I have not indepednently verified _everything_. 
+This was a... tedious exercise. AI tooling was used extensively in scenario modeling and data collection. Manual verification was done in many situations, but I have not independently verified _everything_. 
 
-To assist with that, statements generally will carry statemenst that tell us if we actually saw it and verified it or not:
+To assist with that, statements generally will carry labels that tell us if we actually saw it and verified it or not:
 
+- *No label*: measured in two or more captures.
 - **Seen once**: measured in a single capture or reading.
 - **Inferred**: concluded from measurements, not measured itself.
 - **Documented**: from an AT&T manual or patent, not checked on the bench.
