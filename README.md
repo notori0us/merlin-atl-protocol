@@ -2,8 +2,7 @@
 
 This repository contains the ongoing results of a "black box" reverse engineering effort for an AT&T (later Lucent or Avaya) MERLIN telephone. As of writing, that's around 120+ captures and hundreds of thousands of frames.
 
-The signalling between a classic AT&T MERLIN control unit (206, 410, 820) and its
-phones, measured on a MERLIN 410 with Feature Package 2 and four phone models. 
+To achieve this, I've used 4 different models of voice terminal, connected to a MERLIN 410 base unit.
 
 ![Scope trace of one poll: a 24-bit control frame, a 98 microsecond gap, a 24-bit status frame](images/one-poll.svg)
 
