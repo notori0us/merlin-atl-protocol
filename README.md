@@ -20,17 +20,6 @@ This means MERLIN classic phones have the following properties worth knowing:
 3. Essentially all logic, from ring preference (and cadence) to sending DTMF tones, is done by the control unit and not the voice terminal.
 4. The voice terminal is essentially stateless.
 
-Here's a breakdown of the pins:
-
-| | |
-|---|---|
-| Jack | 8 pins: 1-2 data, 3 = -48 V, 6 = ground, 4-5 speech, 7-8 paging audio |
-| Data pair | 40 kbit/s, three levels, about ±1.45 V differential around a 2.35 V idle (levels **seen once**) |
-| Frame | 16 data bits + CRC-8 (polynomial `0x9B`, init `0xFF`, final XOR `0xFF`), MSB first |
-| Poll | every 25.00 ms, reply about 90 µs after the control frame |
-| Control word | phase bit, 8-bit address, 4-bit value. `81`-`AC` lamps, `18` loudspeaker, `10` filler, `00XY` alert |
-| Status word | bit 8 off hook, bit 10 P, bit 11 T, low byte key code (`42` / `43` = no key) |
-
 ## Contents
 
 1. [Wiring and signals](docs/01-wiring-and-signals.md)
