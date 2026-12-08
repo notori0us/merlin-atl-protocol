@@ -29,7 +29,7 @@ Everything was **passive**. The scope listened. Nothing drove the data pair.
    a later AT&T patent. Then confirmed on every frame since.
 4. **Words.** One thing at a time: press a key, watch the status word. Make a call, watch
    the lamp words. Each button and each feature got its own capture.
-5. **Behaviour.** About 160 scripted scenarios, each captured and read back: every
+5. **Behavior.** About 160 scripted scenarios, each captured and read back: every
    feature the manuals describe that the bench could exercise.
 6. **Sounds.** Each alert word matched to its sound by recording the data pair and a
    microphone together. Pitches and patterns measured from the recordings.
@@ -66,7 +66,7 @@ treat anything attributed to them as **documented**, not checked.
 |---|---|
 | MERLIN Administration Manual, Feature Package 2 (999-504-136 IS, 1985) | Default button layouts, administration procedures, feature list |
 | MERLIN User's Guide, Feature Package 2 (999-500-136 IS, 1985) | Programming codes and procedures for each phone |
-| Service and Maintenance Manual, Models 410 and 820 (518-600-012 IS, 1985) | Hardware, switches, wire colours, power limits. Nothing electrical about the link |
+| Service and Maintenance Manual, Models 410 and 820 (518-600-012 IS, 1985) | Hardware, switches, wire colors, power limits. Nothing electrical about the link |
 | Installation Guide, Models 206 and 410 (518-600-000 IS, 1986) | Switches and power limits. No pinout |
 | AT&T System 25 Reference Manual | A different control unit with related phones. Cross-reference only |
 

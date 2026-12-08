@@ -1,6 +1,6 @@
 # 4. Status words: what the phone says
 
-[← 3. Control words](03-control-words.md) · [README](../README.md) · next: [5. How the control unit behaves →](05-control-unit-behaviour.md)
+[← 3. Control words](03-control-words.md) · [README](../README.md) · next: [5. How the control unit behaves →](05-control-unit-behavior.md)
 
 **In short:** the phone reports two switches and one key. All are levels: the
 word gives the current state and repeats on every poll. There are no press or release
@@ -140,8 +140,8 @@ sends nothing for them:
   even before the control unit has spoken to it.
 
 Everything else lives in the control unit: stored numbers, the ring choice, call
-restrictions, feature settings, pulse or tone dialling.
+restrictions, feature settings, pulse or tone dialing.
 
 ---
 
-next: [5. How the control unit behaves →](05-control-unit-behaviour.md)
+next: [5. How the control unit behaves →](05-control-unit-behavior.md)

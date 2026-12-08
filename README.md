@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/merlin-masthead.png" alt="AT&amp;T MERLIN Communications System, the masthead of the 1985 Administration Manual" width="260">
+</p>
+
 # AT&T MERLIN ATL protocol
 
 This repository contains the ongoing results of a "black box" reverse engineering effort for an AT&T (later Lucent or Avaya) MERLIN telephone. As of writing, that's around 120+ captures and hundreds of thousands of frames.
@@ -35,7 +39,7 @@ Here's a breakdown of the pins:
 2. [Frames and polling](docs/02-frames-and-polling.md)
 3. [Control words](docs/03-control-words.md): lamps, loudspeaker, rings
 4. [Status words](docs/04-status-words.md): hook, switch, key codes
-5. [How the control unit behaves](docs/05-control-unit-behaviour.md)
+5. [How the control unit behaves](docs/05-control-unit-behavior.md)
 6. [Sounds](docs/06-sounds.md)
 7. [Walkthroughs](docs/07-walkthroughs.md): annotated captures
 8. [Open questions](docs/08-open-questions.md)

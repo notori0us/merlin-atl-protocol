@@ -41,7 +41,7 @@
 | **Program mode** | The state of a phone with its T/P switch at P, for setting up its own buttons and ring |
 | **Set**, **voice terminal** | AT&T's words for a phone |
 | **Station** | A phone's position in the system, numbered 10 to 19 on a 410 |
-| **T/P switch** | A three-position switch on each phone: T (test, spring-loaded), centre (normal), P (program) |
+| **T/P switch** | A three-position switch on each phone: T (test, spring-loaded), center (normal), P (program) |
 | **Transfer Return** | An unanswered transfer coming back to ring at the phone that sent it |
 | **Voice announcement** | An intercom call that comes straight out of the called phone's loudspeaker after a beep, instead of ringing |
 

@@ -137,7 +137,7 @@ A button programmed to call another station doubles as that station's status lam
 |---|---|
 | `0` | That station is idle |
 | `1` | It is off hook, on the speaker, or in administration |
-| `8` | It is calling, announcing to, paging or signalling *you* |
+| `8` | It is calling, announcing to, paging or signaling *you* |
 | `2` | Message sent to it (attendant only) |
 | `3` | Busy, and message sent (**seen once**) |
 
@@ -177,7 +177,7 @@ So a 100 ms lift on a ringing call answers it and ends it.
 | Transfer Return | Count 1: 0.65 s. Count 3: 12.7 to 18.4 s. Count 5: 21.95 s. Timed from the last digit dialled. About one ring period per count, but its own timer |
 | Failed Call Pickup | Intercom dropped after 4.2 s (**seen once**) |
 | Intercom ringing tone to the caller | 1.05 s on per 4.21 s. Not in step with the called phone's rings |
-| Stored-number dialling | First digit 3.3 s after an on-hook seizure. 65 ms tone, 43 ms gap. A programmed pause is 1.65 s |
+| Stored-number dialing | First digit 3.3 s after an on-hook seizure. 65 ms tone, 43 ms gap. A programmed pause is 1.65 s |
 | Phone stops answering | 10 to 12 flagged polls, then the port is treated as empty |
 
 All the hold-reminder times ever captured lie on a 5.234 s grid that runs on from one
@@ -214,7 +214,7 @@ rules cover it completely. Unless marked, a row was captured more than once.
 | Feature | What the control unit does |
 |---|---|
 | Lift, hang up, select a line | As the rules |
-| Dialling | Nothing on the data pair. The control unit turns each key into a touch-tone for as long as the key is held, or into loop pulses. Dial tone is the line's own |
+| Dialing | Nothing on the data pair. The control unit turns each key into a touch-tone for as long as the key is held, or into loop pulses. Dial tone is the line's own |
 | Incoming call | Lamp as the rules, ring `8F` on the tick. If the caller gives up: lamp `0`, selection goes home |
 | Line set to Delayed Ring | Lamp `6` for one poll, then `4`. Rings after the delay (**seen once**) |
 | Line set to No Ring, or Do Not Disturb | The same start, and no ring ever (**seen once**) |

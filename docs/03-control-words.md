@@ -3,7 +3,7 @@
 [← 2. Frames and polling](02-frames-and-polling.md) · [README](../README.md) · next: [4. Status words →](04-status-words.md)
 
 **In short:** a control word is an 8-bit address and a 4-bit value. It sets one lamp,
-switches the loudspeaker, or sounds one ring or beep. Nothing else is ever sent.
+switches the loudspeaker, or sounds one ring or beep.
 
 ```text
  bit   15   14   13   12   11 10  9  8  7  6  5  4    3  2  1  0
@@ -26,9 +26,9 @@ with the phase bit set, `0x1836`. They are the same command.
 
 ## All the words there are
 
-| Address | Meaning |
+| Address / function | Meaning |
 |---|---|
-| `00`-`0F` | Not an address. The word `0x00XY` is [alert code](#alert-words-rings-and-beeps) `XY`. `0x0000` means stop, or no alert |
+| `00`-`0F` | The word `0x00XY` is [alert code](#alert-words-rings-and-beeps) `XY`. `0x0000` means stop, or no alert |
 | `10` | Filler. Value always 0 |
 | `18` | [Loudspeaker control](#address-18-the-loudspeaker) |
 | `19` | Always 0, sent in every scan. No known job (**unknown**) |
@@ -42,8 +42,6 @@ with the phase bit set, `0x1836`. They are the same command.
 No word has ever been sent to any other address. In particular this 410 never writes
 to the BIS-34D's display, which appears to be a clock kept inside the phone (**inferred**). So the display
 format can't be learned from this control unit.
-
-The button map of a BIS-34D. Each lamp button shows its key code and its lamp address:
 
 ![Button map of a BIS-34D: key code and lamp address of every button](../images/bis-34d-button-map.svg)
 
@@ -100,7 +98,7 @@ The word is static. The phone makes the flashing itself.
 | `4` | off | slow flash, 0.5 s on, 0.5 s off | A call ringing or waiting that is not the selected one |
 | `5` | off | wink: mostly on, brief blinks off | Held, or being transferred, by another phone |
 | `6` | steady | slow flash | Ringing and selected: lifting the handset answers it |
-| `8` | off | rapid flash, 100 ms period | Held by this phone. Also: the station on that button is calling, paging or signalling you |
+| `8` | off | rapid flash, 100 ms period | Held by this phone. Also: the station on that button is calling, paging or signaling you |
 | `A` | steady | rapid flash | A held line selected while the handset is down. The look is **seen once** |
 | `D` | on with a brief blink off every 0.4 s | slow flash | Program mode: line set to Delayed Ring. The look is **seen once** |
 | `F` | 0.5 s on, 0.5 s off | 0.5 s on, 0.5 s off, lit while red is dark | Your line with another phone bridged on. The look is **seen once** |
@@ -120,7 +118,7 @@ AT&T's patents name the patterns (**documented**): flash 500/500 ms, flutter 50/
 wink 350 ms on and 50 ms off. The wink of value `5` has not been filmed.
 
 The full story of which lamp shows what, and the short steps lamps pass through, is in
-[how the control unit behaves](05-control-unit-behaviour.md#how-a-line-lamp-shows-the-lines-state).
+[how the control unit behaves](05-control-unit-behavior.md#how-a-line-lamp-shows-the-lines-state).
 
 ## Address 18: the loudspeaker
 
@@ -197,7 +195,7 @@ when the ring choice was changed.
 
 What the sounds are made of, and the eight ring choices, are in [sounds](06-sounds.md).
 When and how often the control unit sends each code is in
-[how the control unit behaves](05-control-unit-behaviour.md#rings-and-the-1025-s-tick).
+[how the control unit behaves](05-control-unit-behavior.md#rings-and-the-1025-s-tick).
 
 ### Three sounds have no alert word
 

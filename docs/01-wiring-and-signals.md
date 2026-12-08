@@ -17,7 +17,7 @@ a digital link, one is 48 V power, and two are analog audio.
          data  -48 V  speech gnd  paging
 ```
 
-| Pins | T568B colours | Name here | What it carries |
+| Pins | T568B colors | Name here | What it carries |
 |---|---|---|---|
 | 1, 2 | white-orange, orange | Data pair | The polled 40 kbit/s link, both directions |
 | 3 | white-green | -48 V | Power for the phone |

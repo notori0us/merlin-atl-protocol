@@ -43,7 +43,7 @@ US 4,477,697 defines an 8-bit "ring data word". Read bit for bit as the alert co
 | Prefix (bits 4, 3) | `00` none. `01` medium tone for 600 ms ("outside"). `10` medium tone for the first 200 ms ("inside"). `11` tone, gap, tone of 100 ms each ("priority") |
 | Suffix (bits 7 to 5) | With a long envelope: three 200 ms slots, 0 = low and 1 = high, and `100` = medium in all three |
 
-**For it:** a synthesiser built on this table reproduces all 20 recorded codes. One
+**For it:** a synthesizer built on this table reproduces all 20 recorded codes. One
 code, `D6`, was predicted from the table before it was ever recorded (0.2 s, low pitch,
 warbled) and then matched: 207 to 210 ms at about 535 Hz, warbled.
 
