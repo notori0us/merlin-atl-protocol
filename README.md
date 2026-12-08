@@ -2,8 +2,6 @@
   <img src="images/merlin-masthead.png" alt="AT&amp;T MERLIN Communications System, the masthead of the 1985 Administration Manual" width="260">
 </p>
 
-# AT&T MERLIN ATL protocol
-
 This repository contains the ongoing results of a "black box" reverse engineering effort for an AT&T (later Lucent or Avaya) MERLIN telephone. As of writing, that's around 120+ captures and hundreds of thousands of frames.
 
 To achieve this, I've used 4 different models of voice terminal, connected to a MERLIN 410 base unit with Feature Package 2. The later MLX (MERLIN Legend) and 4400 (Magix) phones use other protocols and are not covered.
