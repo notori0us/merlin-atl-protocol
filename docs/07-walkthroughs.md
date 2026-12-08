@@ -2,14 +2,21 @@
 
 [← 6. Sounds](06-sounds.md) · [README](../README.md) · next: [8. Open questions →](08-open-questions.md)
 
-Two captures, with a note on each word.
-
-Each line of a capture is one poll:
+Two captures, shown as listings. Each line is one poll, 25 ms apart: the raw control
+word and status word in hex, then what each one means.
 
 ```text
-   time, ms    since last   control word + check   status word + check
-  5077.415       25.00      C 008f ab              S 0043 b0
+  time ms    control  status   what the control unit said                  what the phone said
+  ---------  -------  ------   ------------------------------------------  -------------------
+   5077.415  008f     0043     RING   outside call, ring 4                on hook
 ```
+
+- `LAMP` names the button and how its lamp looks. The names are this phone's layout:
+  Line A is lamp `83`, Line B is `85`, its own station button is `93` (**inferred**),
+  station 11's button is `94`. Other lamps are given by address.
+- `-` is a filler. `STOP` is the word `0x0000`. `SPKR` is the loudspeaker.
+- Capitals in the right-hand column mark a change: `HANDSET UP`, `HOLD down`.
+- Check bytes are left out. `...` skips polls that carry only scan words and fillers.
 
 The [reference code](../reference/merlin_atl.py) explains any word:
 `python3 reference/merlin_atl.py c 008f`.
@@ -21,15 +28,17 @@ in order.
 
 ### 1. The empty jack gets its first reply
 
-The control unit polls the jack every 25 ms with a filler and gets nothing back (`S -`).
+The control unit polls the jack every 25 ms with a filler and gets nothing back.
 Then the phone answers: `0043` = on hook, no key down.
 
 ```text
- 36975.175   25.00  C 1100 a3  S -          filler, no reply
- 37000.175   25.00  C 1100 a3  S -          filler, no reply
- 37025.175   25.00  C 1100 a3  S -          filler, no reply
- 37050.173   25.00  C 1100 a3  S 0043 b0    first reply
- 37075.173   25.00  C 1100 a3  S 0043 b0
+  time ms    control  status   what the control unit said                  what the phone said
+  ---------  -------  ------   ------------------------------------------  -------------------
+  36975.175  1100     -        -                                          no reply
+  37000.175  1100     -        -                                          no reply
+  37025.175  1100     -        -                                          no reply
+  37050.173  1100     0043     -                                          on hook
+  37075.173  1100     0043     -                                          on hook
 ```
 
 ### 2. The control unit sets the phone up
@@ -39,13 +48,15 @@ known state: all lamps cleared, ringer quiet, loudspeaker off, and the red lamp 
 Line A.
 
 ```text
- 37100.170   25.00  C 1800 05  S 0043 b0    80=0   clear the lamps 81 to 8F
- 37125.170   25.00  C 1900 13  S 0043 b0    90=0   clear the lamps 91 to 9C
- 37150.170   25.00  C 1a00 29  S 0043 b0    A0=0   clear the lamps A1 to AC
- 37175.168   25.00  C 1000 b5  S 0043 b0    0x0000 stop any ring
- 37200.167   25.00  C 1185 f2  S 0043 b0    18=5   loudspeaker off
- 37225.165   25.00  C 1832 fe  S 0043 b0    83=2   lamp 83 (Line A) red: the selected line
- 37250.165   25.00  C 1190 9a  S 0043 b0    19=0   (no known job)
+  time ms    control  status   what the control unit said                  what the phone said
+  ---------  -------  ------   ------------------------------------------  -------------------
+  37100.170  1800     0043     CLEAR  lamps 81 to 8F                      on hook
+  37125.170  1900     0043     CLEAR  lamps 91 to 9C                      on hook
+  37150.170  1a00     0043     CLEAR  lamps A1 to AC                      on hook
+  37175.168  1000     0043     STOP                                       on hook
+  37200.167  1185     0043     SPKR   off                                 on hook
+  37225.165  1832     0043     LAMP   Line A        red                   on hook
+  37250.165  1190     0043     ADDR   19 = 0 (no known job)               on hook
 ```
 
 The first hex digit of a control word is the phase bit and can be ignored when reading:
@@ -60,15 +71,17 @@ on the phone, one after another, and says what that lamp should show. `A3=0` mea
 Every second poll is a filler. So the pattern on the wire is lamp, filler, lamp, filler:
 
 ```text
- 37275.165   25.00  C 1a10 1b  S 0043 b0    A1=0   lamp A1: off
- 37300.162   25.00  C 1a20 4d  S 0043 b0    A2=0   lamp A2: off
- 37325.162   25.00  C 1100 a3  S 0043 b0    filler
- 37350.163   25.00  C 1a30 7f  S 0043 b0    A3=0   lamp A3: off
- 37375.160   25.00  C 1100 a3  S 0043 b0    filler
- 37400.160   25.00  C 1a40 e1  S 0043 b0    A4=0   lamp A4: off
- 37425.157   25.00  C 0100 58  S 0043 b0    filler (phase bit now 0)
- 37450.158   25.00  C 0a50 28  S 0043 b0    A5=0   lamp A5: off
-   ...and so on
+  time ms    control  status   what the control unit said                  what the phone said
+  ---------  -------  ------   ------------------------------------------  -------------------
+  37275.165  1a10     0043     LAMP   A1            off                   on hook
+  37300.162  1a20     0043     LAMP   A2            off                   on hook
+  37325.162  1100     0043     -                                          on hook
+  37350.163  1a30     0043     LAMP   A3            off                   on hook
+  37375.160  1100     0043     -                                          on hook
+  37400.160  1a40     0043     LAMP   A4            off                   on hook
+  37425.157  0100     0043     -                                          on hook
+  37450.158  0a50     0043     LAMP   A5            off                   on hook
+             ...
 ```
 
 The rest of the pass, without the fillers:
@@ -95,9 +108,6 @@ sends the new lamp value at once and then carries on with the scan.
 The same model of phone, at station 10. An outside call arrives on Line A. Rows between
 the ones shown are scan words and fillers and are left out (`...`).
 
-Lamps in this capture: `83` = Line A, `85` = Line B, `93` = this station's own button
-(**inferred**), `94` = the button for station 11.
-
 ### 1. The call arrives
 
 The Line A lamp was `2` (red: selected). It goes to `6`: red steady, green flashing,
@@ -105,10 +115,12 @@ The Line A lamp was `2` (red: selected). It goes to `6`: red steady, green flash
 ring, then the ring itself.
 
 ```text
-  4577.438   25.00  C 1836 3f  S 0043 b0    83=6   Line A is ringing
-   ...
-  5052.415   25.00  C 0000 4e  S 0043 b0    0x0000 stop word before a ring
-  5077.415   25.00  C 008f ab  S 0043 b0    alert 8F: ring
+  time ms    control  status   what the control unit said                  what the phone said
+  ---------  -------  ------   ------------------------------------------  -------------------
+   4577.438  1836     0043     LAMP   Line A        red + green flash     on hook
+             ...
+   5052.415  0000     0043     STOP                                       on hook
+   5077.415  008f     0043     RING   outside call, ring 4                on hook
 ```
 
 ### 2. The handset is lifted
@@ -117,12 +129,14 @@ The status word changes from `0043` to `0143`: off hook. 175 ms later the contro
 answers. Line A goes to `3` (red and green steady: in use here). No more rings are sent.
 
 ```text
-  8427.260   25.00  C 0100 58  S 0143 a6    filler. The phone now reports off hook
-   ...
-  8602.253   25.00  C 1931 de  S 0143 a6    93=1   this station is busy
-  8627.253   25.00  C 1833 65  S 0143 a6    83=3   Line A in use here
-   ...
-  9127.228   25.00  C 0000 4e  S 0143 a6    0x0000 a lone stop word after the lift
+  time ms    control  status   what the control unit said                  what the phone said
+  ---------  -------  ------   ------------------------------------------  -------------------
+   8427.260  0100     0143     -                                          HANDSET UP
+             ...
+   8602.253  1931     0143     LAMP   own station   green                 off hook
+   8627.253  1833     0143     LAMP   Line A        red + green           off hook
+             ...
+   9127.228  0000     0143     STOP                                       off hook
 ```
 
 ### 3. Station 11 picks up its handset, then joins the call
@@ -132,12 +146,14 @@ lets go of Line B and presses Line A. Line A goes to `F`: red and green flashing
 turn, meaning someone else is on your call. The `6` in between is a one-poll step.
 
 ```text
-  9827.198   25.00  C 1941 40  S 0143 a6    94=1   station 11 is off hook
-  9852.195   25.00  C 1851 64  S 0143 a6    85=1   Line B in use elsewhere
-   ...
- 11102.137   25.00  C 0850 04  S 0143 a6    85=0   Line B free again
- 11127.138   25.00  C 0836 c4  S 0143 a6    83=6   (step)
- 11152.135   25.00  C 083f 46  S 0143 a6    83=F   Line A is shared
+  time ms    control  status   what the control unit said                  what the phone said
+  ---------  -------  ------   ------------------------------------------  -------------------
+   9827.198  1941     0143     LAMP   station 11    green                 off hook
+   9852.195  1851     0143     LAMP   Line B        green                 off hook
+             ...
+  11102.137  0850     0143     LAMP   Line B        off                   off hook
+  11127.138  0836     0143     LAMP   Line A        red + green flash     off hook
+  11152.135  083f     0143     LAMP   Line A        red/green in turn     off hook
 ```
 
 ### 4. Station 11 hangs up
@@ -145,9 +161,11 @@ turn, meaning someone else is on your call. The `6` in between is a one-poll ste
 The same steps in reverse.
 
 ```text
- 16501.890   25.00  C 0940 20  S 0143 a6    94=0   station 11 is on hook
- 16526.890   25.00  C 0836 c4  S 0143 a6    83=6   (step)
- 16551.888   25.00  C 1833 65  S 0143 a6    83=3   Line A is ours alone again
+  time ms    control  status   what the control unit said                  what the phone said
+  ---------  -------  ------   ------------------------------------------  -------------------
+  16501.890  0940     0143     LAMP   station 11    off                   off hook
+  16526.890  0836     0143     LAMP   Line A        red + green flash     off hook
+  16551.888  1833     0143     LAMP   Line A        red + green           off hook
 ```
 
 ### 5. Hold is pressed
@@ -157,16 +175,18 @@ control unit answers after the release with the hold sequence `7`, `3`, `1`, `8`
 `8` is green rapid flash: held by this phone.
 
 ```text
- 19976.730   25.00  C 1000 b5  S 0163 c2    Hold is down (the 1000 is a scan word)
- 20001.730   25.00  C 1100 a3  S 0163 c2
- 20026.730   25.00  C 1100 a3  S 0163 c2
- 20051.727   25.00  C 0100 58  S 0163 c2
- 20076.728   25.00  C 0100 58  S 0143 a6    Hold is released
- 20101.725   25.00  C 0837 5f  S 0143 a6    83=7
- 20126.725   25.00  C 0837 5f  S 0143 a6    83=7
- 20151.723   25.00  C 0833 9e  S 0143 a6    83=3
- 20176.722   25.00  C 0831 33  S 0143 a6    83=1
- 20201.720   25.00  C 0838 b1  S 0143 a6    83=8   Line A is on hold
+  time ms    control  status   what the control unit said                  what the phone said
+  ---------  -------  ------   ------------------------------------------  -------------------
+  19976.730  1000     0163     STOP   (scan)                              off hook, HOLD down
+  20001.730  1100     0163     -                                          off hook, HOLD down
+  20026.730  1100     0163     -                                          off hook, HOLD down
+  20051.727  0100     0163     -                                          off hook, HOLD down
+  20076.728  0100     0143     -                                          off hook
+  20101.725  0837     0143     LAMP   Line A        value 7 (step)        off hook
+  20126.725  0837     0143     LAMP   Line A        value 7 (step)        off hook
+  20151.723  0833     0143     LAMP   Line A        red + green           off hook
+  20176.722  0831     0143     LAMP   Line A        green                 off hook
+  20201.720  0838     0143     LAMP   Line A        green rapid flash     off hook
 ```
 
 ### 6. The handset is put down
@@ -176,10 +196,12 @@ to Line B, so that lifting the handset would start a new call and not retrieve t
 one.
 
 ```text
- 22051.635   25.00  C 0100 58  S 0043 b0    filler. The phone now reports on hook
-   ...
- 22226.627   25.00  C 0930 be  S 0043 b0    93=0   this station is no longer busy
- 22251.628   25.00  C 0852 a9  S 0043 b0    85=2   Line B is now the selected line
+  time ms    control  status   what the control unit said                  what the phone said
+  ---------  -------  ------   ------------------------------------------  -------------------
+  22051.635  0100     0043     -                                          HANDSET DOWN
+             ...
+  22226.627  0930     0043     LAMP   own station   off                   on hook
+  22251.628  0852     0043     LAMP   Line B        red                   on hook
 ```
 
 ### 7. The Line A button is pressed, handset still down
@@ -188,20 +210,24 @@ Key code `68` is the Line A button. Line B loses its red lamp, and Line A goes t
 red steady with green rapid flash, meaning held and selected.
 
 ```text
- 29801.280   25.00  C 1930 45  S 0068 fb    the Line A button is down (the 1930 is a scan word)
- 29826.280   25.00  C 1100 a3  S 0068 fb
- 29851.278   25.00  C 1850 ff  S 0068 fb    85=0   Line B no longer selected
- 29876.278   25.00  C 183a e7  S 0068 fb    83=A   Line A held and selected
- 29901.275   25.00  C 1940 db  S 0043 b0    the button is released
+  time ms    control  status   what the control unit said                  what the phone said
+  ---------  -------  ------   ------------------------------------------  -------------------
+  29801.280  1930     0068     LAMP   own station   off  (scan)           on hook, LINE A down
+  29826.280  1100     0068     -                                          on hook, LINE A down
+  29851.278  1850     0068     LAMP   Line B        off                   on hook, LINE A down
+  29876.278  183a     0068     LAMP   Line A        red + green rapid flash  on hook, LINE A down
+  29901.275  1940     0043     LAMP   station 11    off  (scan)           on hook
 ```
 
 ### 8. The handset is lifted and the call comes back
 
 ```text
- 35251.030   25.00  C 0100 58  S 0143 a6    filler. Off hook
-   ...
- 35401.025   25.00  C 0931 25  S 0143 a6    93=1   this station is busy
- 35426.022   25.00  C 0833 9e  S 0143 a6    83=3   Line A in use here: the held call is back
+  time ms    control  status   what the control unit said                  what the phone said
+  ---------  -------  ------   ------------------------------------------  -------------------
+  35251.030  0100     0143     -                                          HANDSET UP
+             ...
+  35401.025  0931     0143     LAMP   own station   green                 off hook
+  35426.022  0833     0143     LAMP   Line A        red + green           off hook
 ```
 
 ### 9. Hang up
@@ -209,10 +235,12 @@ red steady with green rapid flash, meaning held and selected.
 The call ends. Line A returns to `2`, where it started.
 
 ```text
- 36850.957   25.00  C 1100 a3  S 0043 b0    filler. On hook
-   ...
- 37075.947   25.00  C 0930 be  S 0043 b0    93=0   this station is no longer busy
- 37100.945   25.00  C 0832 05  S 0043 b0    83=2   Line A idle and selected
+  time ms    control  status   what the control unit said                  what the phone said
+  ---------  -------  ------   ------------------------------------------  -------------------
+  36850.957  1100     0043     -                                          HANDSET DOWN
+             ...
+  37075.947  0930     0043     LAMP   own station   off                   on hook
+  37100.945  0832     0043     LAMP   Line A        red                   on hook
 ```
 
 ---
