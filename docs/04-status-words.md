@@ -70,6 +70,8 @@ key matrix (**inferred**).
 
 ### Buttons with lamps
 
+![Button map of a BIS-34D: key code and lamp address of every button](../images/bis-34d-button-map.svg)
+
 Each cell is **key code → lamp address**. The tables are laid out like the phone: top
 row of the table is the top button. The 10-button sets have only the first table.
 

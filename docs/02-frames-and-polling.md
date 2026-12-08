@@ -31,35 +31,6 @@ with a 24-bit frame about 90 µs later. A frame is 16 data bits and an 8-bit CRC
 
 The picture in the [README](../README.md) shows one real poll.
 
-## The check byte
-
-**CRC-8, polynomial `0x9B`** (x⁸ + x⁷ + x⁴ + x³ + x + 1), start value `0xFF`, result
-inverted (XOR `0xFF`), no bit reflection, computed over the 16 data bits, most
-significant bit first.
-
-```python
-def crc8(word):
-    c = 0xFF
-    for byte in (word >> 8, word & 0xFF):
-        c ^= byte
-        for _ in range(8):
-            c = ((c << 1) ^ 0x9B) & 0xFF if c & 0x80 else (c << 1) & 0xFF
-    return c ^ 0xFF
-```
-
-Not one mismatch in 722,380 decoded frames. Test values:
-
-| Word | Check | | Word | Check |
-|---|---|---|---|---|
-| `0x0100` | `0x58` | | `0x0043` | `0xB0` |
-| `0x1100` | `0xA3` | | `0x0042` | `0x2B` |
-| `0x0000` | `0x4E` | | `0x008F` | `0xAB` |
-| `0x1000` | `0xB5` | | `0x8100` | `0x77` |
-| `0x0005` | `0x14` | | `0x9100` | `0x8C` |
-
-The pair `0x0005` → `0x14` comes from a patent, not the bench: it is the one example
-frame printed in US 5,048,080. The 410 also sends this word, as alert `05`.
-
 ## A frame, bit by bit
 
 This is the control frame from the README's picture, exactly as it crossed the wire:
@@ -73,7 +44,7 @@ first bit sent                                    last bit sent
      control word 0x008F                check byte
 ```
 
-`crc8(0x008F)` is `0xAB`, so the frame is good. Word `0x008F` has address high nibble 0,
+The [check byte](#the-check-byte) for `0x008F` works out to `0xAB`, so the frame is good. Word `0x008F` has address high nibble 0,
 which makes it an alert: [ring once](03-control-words.md#alert-words-rings-and-beeps).
 The phone's reply was `0x0043` with check `0xB0`:
 [on hook, no key down](04-status-words.md).
@@ -142,9 +113,9 @@ Within 50 ms of the first reply the control unit sends, on consecutive polls:
 | `18=5` | Loudspeaker off |
 | `83=2` (or whichever line is selected) | Light the selected line's red lamp |
 | `19=0` | Always sent, no known job |
-| then | The lamp scan, for as long as the phone answers |
 
-The words after the three clears vary between captures. The sequence is the same
+After these the [lamp scan](03-control-words.md#the-lamp-scan) runs for as long as the
+phone answers. The words after the three clears vary between captures. The sequence is the same
 for every phone model. There is an annotated real example in the
 [walkthroughs](07-walkthroughs.md#a-phone-is-plugged-in).
 
@@ -187,6 +158,35 @@ on purpose.
 Outside unplugs and power-on these flags are rare: eight exchanges in 124 captures.
 Wiggling the bench tap's breadboard produced two of them in five seconds (**seen once**),
 so most are probably the tap's doing and not something a healthy system does.
+
+## The check byte
+
+**CRC-8, polynomial `0x9B`** (x⁸ + x⁷ + x⁴ + x³ + x + 1), start value `0xFF`, result
+inverted (XOR `0xFF`), no bit reflection, computed over the 16 data bits, most
+significant bit first.
+
+```python
+def crc8(word):
+    c = 0xFF
+    for byte in (word >> 8, word & 0xFF):
+        c ^= byte
+        for _ in range(8):
+            c = ((c << 1) ^ 0x9B) & 0xFF if c & 0x80 else (c << 1) & 0xFF
+    return c ^ 0xFF
+```
+
+Not one mismatch in 722,380 decoded frames. Test values:
+
+| Word | Check | | Word | Check |
+|---|---|---|---|---|
+| `0x0100` | `0x58` | | `0x0043` | `0xB0` |
+| `0x1100` | `0xA3` | | `0x0042` | `0x2B` |
+| `0x0000` | `0x4E` | | `0x008F` | `0xAB` |
+| `0x1000` | `0xB5` | | `0x8100` | `0x77` |
+| `0x0005` | `0x14` | | `0x9100` | `0x8C` |
+
+The pair `0x0005` → `0x14` comes from a patent, not the bench: it is the one example
+frame printed in US 5,048,080. The 410 also sends this word, as alert `05`.
 
 ---
 

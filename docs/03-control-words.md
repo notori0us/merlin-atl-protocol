@@ -43,8 +43,11 @@ No word has ever been sent to any other address. In particular this 410 never wr
 to the BIS-34D's display, which appears to be a clock kept inside the phone (**inferred**). So the display
 format can't be learned from this control unit.
 
-Which button has which lamp address is in the
-[key and lamp map](04-status-words.md#buttons-with-lamps).
+The button map of a BIS-34D. Each lamp button shows its key code and its lamp address:
+
+![Button map of a BIS-34D: key code and lamp address of every button](../images/bis-34d-button-map.svg)
+
+The same map as tables is in [status words](04-status-words.md#buttons-with-lamps).
 
 ## The filler
 

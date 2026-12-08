@@ -70,8 +70,8 @@ bench tap itself is the likely cause.
 
 | Question | Needs |
 |---|---|
-| How does a control unit write to the display of a display phone? This 410 never does | A Merlin II or a System 25 (release 1, version 2) control unit, or documents |
-| Do the 206, the 820 and the Merlin Plus behave the same? Do other feature cartridges? | Those units |
+| How does a control unit write to the display of a display phone? This 410 never does | A MERLIN II or a System 25 (release 1, version 2) control unit, or documents |
+| Do the 206, the 820 and the MERLIN Plus behave the same? Do other feature cartridges? | Those units |
 | The 410 with no feature cartridge at all ("Standard Features") | Pulling the cartridge |
 | What is on a phone's "Other" jack, used for accessories? | Careful probing. Not started |
 | Hands-Free Unit, Headset Adapter, General Purpose Adapter, the 5-button phone | Those accessories |
@@ -94,8 +94,6 @@ bench tap itself is the likely cause.
 - **The tones' 0.263 s unit.** Not a whole number of polls. Its source is unknown.
 - **Voice switching on the paging pair.** (**Seen once.**) Something lets only one end of a hands-free
   call through at a time. Where it sits is unknown.
-- **Pin numbering.** Whether the bench cords were straight or reversed was not confirmed,
-  see [wiring](01-wiring-and-signals.md#the-station-jack).
 - **A handful of features never captured:** conference with an intercom party, transfer to a busy
   station, call pickup of a call ringing only elsewhere, and a few programming codes.
 

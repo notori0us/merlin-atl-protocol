@@ -2,7 +2,7 @@
 
 [← 4. Status words](04-status-words.md) · [README](../README.md) · next: [6. Sounds →](06-sounds.md)
 
-**In short:** the rules a Merlin 410 with Feature Package 2 follows when it decides
+**In short:** the rules a MERLIN 410 with Feature Package 2 follows when it decides
 what to send, then each feature in a line or two.
 
 Words like *line*, *station*, *Intercom* and *attendant* are explained in the
@@ -291,7 +291,7 @@ Nothing on the data pair differs for a restricted station. The line is taken, di
 is heard, keys are reported, no refusal is sent. The control unit does not send
 the touch-tones to the line.
 
-## Not typical of a healthy Merlin
+## Not typical of a healthy MERLIN
 
 Two things about this particular bench:
 
@@ -299,7 +299,7 @@ Two things about this particular bench:
   battery in its feature cartridge is worn out (**inferred**). No manual read so far says
   what a healthy unit retains.
 - Its outside lines come from a modern analog gateway. Dial tone, reorder tone, hold
-  music and the disconnect signal are the gateway's, not the Merlin's.
+  music and the disconnect signal are the gateway's, not the MERLIN's.
 
 ---
 

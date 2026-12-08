@@ -19,12 +19,12 @@
 | **Tick** | The control unit's free-running 1.025 s beat that rings are timed on |
 | **`83=6`** | Shorthand for "a control word with address 83 and value 6" |
 
-## Merlin words
+## MERLIN words
 
 | Word | Meaning |
 |---|---|
 | **Administration** | Setting up the whole system from the attendant's phone: lines per station, restrictions, paging groups |
-| **ATL** | AT&T's later name for this family of phones and their link: the System 25 manual has an "ATL line" circuit pack for them, and the Merlin Legend manual speaks of the "analog multiline telephone protocol (40 kbps)". Voice is analog, signalling is digital |
+| **ATL** | Analog Terminal Link. AT&T's name, in its System 25 and MERLIN II manuals, for the interface these phones use: the System 25 manual says its 7300H voice terminals "are the same as those used with MERLIN Communications Systems" and "connect to ports on the Analog Terminal Link (ATL) Line" circuit pack. The classic MERLIN manuals never use the term |
 | **Attendant** | The phone on the first station jack (station 10). It can administer the system |
 | **Auto Dial** | A one-touch button. An *Intercom* Auto Dial button calls another station and its lamp shows whether that station is busy. An *Outside* Auto Dial button dials a stored number |
 | **BIS** | "Built-in speakerphone". The BIS-10 and BIS-34 are later phone models. The BIS-34D adds a display |

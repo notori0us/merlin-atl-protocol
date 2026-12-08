@@ -2,7 +2,7 @@
 
 [← 5. How the control unit behaves](05-control-unit-behaviour.md) · [README](../README.md) · next: [7. Walkthroughs →](07-walkthroughs.md)
 
-**In short:** there are two kinds of sound in a Merlin.
+**In short:** there are two kinds of sound in a MERLIN.
 
 - **Rings and beeps** come from the phone's own ringer. The phone builds them from one
   command word each. Nothing travels on an audio pair.

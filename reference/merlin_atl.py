@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Merlin ATL frames in about a hundred lines: build them, check them, read them.
+"""MERLIN ATL frames in about a hundred lines: build them, check them, read them.
 
     python3 merlin_atl.py                 run the self-test
     python3 merlin_atl.py c 008f          explain a control word (control unit -> set)

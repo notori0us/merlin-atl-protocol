@@ -1,0 +1,330 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 850" width="980" height="850">
+<rect width="980" height="850" fill="#ffffff"/>
+<rect x="20" y="20" width="940" height="810" rx="18" fill="#fafafa" stroke="#222" stroke-width="2"/>
+<rect x="50" y="70" width="150" height="640" rx="40" fill="#eeeeee" stroke="#999" stroke-width="1.2"/>
+<text x="125" y="380" font-size="12" fill="#888" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">handset</text>
+<text x="125" y="398" font-size="9.5" fill="#888" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">hook switch = status bit 8</text>
+<rect x="240" y="50" width="70" height="40" rx="5" fill="#ececec" stroke="#333" stroke-width="1.2"/>
+<text x="275.0" y="67.0" font-size="11.5" fill="#111" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Set</text>
+<text x="275.0" y="82.0" font-size="9" fill="#888" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">not reported</text>
+<rect x="318" y="50" width="70" height="40" rx="5" fill="#ececec" stroke="#333" stroke-width="1.2"/>
+<text x="353.0" y="67.0" font-size="11.5" fill="#111" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Start / Fwd</text>
+<text x="353.0" y="82.0" font-size="9" fill="#888" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">not reported</text>
+<rect x="396" y="50" width="70" height="40" rx="5" fill="#ececec" stroke="#333" stroke-width="1.2"/>
+<text x="431.0" y="67.0" font-size="11.5" fill="#111" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Stop / Rev</text>
+<text x="431.0" y="82.0" font-size="9" fill="#888" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">not reported</text>
+<rect x="474" y="50" width="70" height="40" rx="5" fill="#ececec" stroke="#333" stroke-width="1.2"/>
+<text x="509.0" y="67.0" font-size="11.5" fill="#111" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Time / Exit</text>
+<text x="509.0" y="82.0" font-size="9" fill="#888" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">not reported</text>
+<rect x="580" y="46" width="330" height="48" rx="5" fill="#e4ecdf" stroke="#666" stroke-width="1.2"/>
+<text x="745" y="75" font-size="11" fill="#666" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">display (a clock kept in the phone)</text>
+<rect x="240" y="135" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="252" cy="149" r="4.5" fill="#d0342c"/>
+<circle cx="252" cy="165" r="4.5" fill="#2f9e44"/>
+<text x="290" y="155" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">7A</text>
+<text x="290" y="172" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="337" y="155" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">89</text>
+<text x="337" y="172" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="240" y="185" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="252" cy="199" r="4.5" fill="#d0342c"/>
+<circle cx="252" cy="215" r="4.5" fill="#2f9e44"/>
+<text x="290" y="205" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">79</text>
+<text x="290" y="222" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="337" y="205" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">87</text>
+<text x="337" y="222" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="240" y="235" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="252" cy="249" r="4.5" fill="#d0342c"/>
+<circle cx="252" cy="265" r="4.5" fill="#2f9e44"/>
+<text x="290" y="255" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">78</text>
+<text x="290" y="272" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="337" y="255" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">85</text>
+<text x="337" y="272" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="240" y="285" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="252" cy="299" r="4.5" fill="#d0342c"/>
+<circle cx="252" cy="315" r="4.5" fill="#2f9e44"/>
+<text x="290" y="305" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">68</text>
+<text x="290" y="322" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="337" y="305" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">83</text>
+<text x="337" y="322" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="240" y="335" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="252" cy="349" r="4.5" fill="#d0342c"/>
+<circle cx="252" cy="365" r="4.5" fill="#2f9e44"/>
+<text x="290" y="355" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">69</text>
+<text x="290" y="372" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="337" y="355" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">81</text>
+<text x="337" y="372" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="384" y="135" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="396" cy="149" r="4.5" fill="#d0342c"/>
+<circle cx="396" cy="165" r="4.5" fill="#2f9e44"/>
+<text x="434" y="155" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">72</text>
+<text x="434" y="172" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="481" y="155" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">8A</text>
+<text x="481" y="172" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="384" y="185" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="396" cy="199" r="4.5" fill="#d0342c"/>
+<circle cx="396" cy="215" r="4.5" fill="#2f9e44"/>
+<text x="434" y="205" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">71</text>
+<text x="434" y="222" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="481" y="205" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">88</text>
+<text x="481" y="222" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="384" y="235" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="396" cy="249" r="4.5" fill="#d0342c"/>
+<circle cx="396" cy="265" r="4.5" fill="#2f9e44"/>
+<text x="434" y="255" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">70</text>
+<text x="434" y="272" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="481" y="255" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">86</text>
+<text x="481" y="272" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="384" y="285" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="396" cy="299" r="4.5" fill="#d0342c"/>
+<circle cx="396" cy="315" r="4.5" fill="#2f9e44"/>
+<text x="434" y="305" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">60</text>
+<text x="434" y="322" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="481" y="305" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">84</text>
+<text x="481" y="322" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="384" y="335" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="396" cy="349" r="4.5" fill="#d0342c"/>
+<circle cx="396" cy="365" r="4.5" fill="#2f9e44"/>
+<text x="434" y="355" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">61</text>
+<text x="434" y="372" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="481" y="355" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">82</text>
+<text x="481" y="372" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="560" y="135" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="572" cy="149" r="4.5" fill="#d0342c"/>
+<circle cx="572" cy="165" r="4.5" fill="#2f9e44"/>
+<text x="610" y="155" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">67</text>
+<text x="610" y="172" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="657" y="155" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">9C</text>
+<text x="657" y="172" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="560" y="185" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="572" cy="199" r="4.5" fill="#d0342c"/>
+<circle cx="572" cy="215" r="4.5" fill="#2f9e44"/>
+<text x="610" y="205" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">5F</text>
+<text x="610" y="222" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="657" y="205" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">9B</text>
+<text x="657" y="222" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="560" y="235" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="572" cy="249" r="4.5" fill="#d0342c"/>
+<circle cx="572" cy="265" r="4.5" fill="#2f9e44"/>
+<text x="610" y="255" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">57</text>
+<text x="610" y="272" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="657" y="255" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">9A</text>
+<text x="657" y="272" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="560" y="285" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="572" cy="299" r="4.5" fill="#d0342c"/>
+<circle cx="572" cy="315" r="4.5" fill="#2f9e44"/>
+<text x="610" y="305" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">56</text>
+<text x="610" y="322" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="657" y="305" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">99</text>
+<text x="657" y="322" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="560" y="335" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="572" cy="349" r="4.5" fill="#d0342c"/>
+<circle cx="572" cy="365" r="4.5" fill="#2f9e44"/>
+<text x="610" y="355" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">5E</text>
+<text x="610" y="372" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="657" y="355" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">98</text>
+<text x="657" y="372" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="560" y="385" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="572" cy="399" r="4.5" fill="#d0342c"/>
+<circle cx="572" cy="415" r="4.5" fill="#2f9e44"/>
+<text x="610" y="405" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">66</text>
+<text x="610" y="422" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="657" y="405" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">97</text>
+<text x="657" y="422" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="560" y="435" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="572" cy="449" r="4.5" fill="#d0342c"/>
+<circle cx="572" cy="465" r="4.5" fill="#2f9e44"/>
+<text x="610" y="455" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">65</text>
+<text x="610" y="472" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="657" y="455" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">96</text>
+<text x="657" y="472" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="560" y="485" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="572" cy="499" r="4.5" fill="#d0342c"/>
+<circle cx="572" cy="515" r="4.5" fill="#2f9e44"/>
+<text x="610" y="505" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">5D</text>
+<text x="610" y="522" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="657" y="505" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">95</text>
+<text x="657" y="522" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="560" y="535" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="572" cy="549" r="4.5" fill="#d0342c"/>
+<circle cx="572" cy="565" r="4.5" fill="#2f9e44"/>
+<text x="610" y="555" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">55</text>
+<text x="610" y="572" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="657" y="555" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">94</text>
+<text x="657" y="572" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="560" y="585" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="572" cy="599" r="4.5" fill="#d0342c"/>
+<circle cx="572" cy="615" r="4.5" fill="#2f9e44"/>
+<text x="610" y="605" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">54</text>
+<text x="610" y="622" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="657" y="605" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">93</text>
+<text x="657" y="622" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="560" y="635" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="572" cy="649" r="4.5" fill="#d0342c"/>
+<circle cx="572" cy="665" r="4.5" fill="#2f9e44"/>
+<text x="610" y="655" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">5C</text>
+<text x="610" y="672" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="657" y="655" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">92</text>
+<text x="657" y="672" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="560" y="685" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="572" cy="699" r="4.5" fill="#d0342c"/>
+<circle cx="572" cy="715" r="4.5" fill="#2f9e44"/>
+<text x="610" y="705" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">64</text>
+<text x="610" y="722" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="657" y="705" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">91</text>
+<text x="657" y="722" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="704" y="135" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="716" cy="149" r="4.5" fill="#d0342c"/>
+<circle cx="716" cy="165" r="4.5" fill="#2f9e44"/>
+<text x="754" y="155" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">7F</text>
+<text x="754" y="172" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="801" y="155" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">AC</text>
+<text x="801" y="172" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="704" y="185" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="716" cy="199" r="4.5" fill="#d0342c"/>
+<circle cx="716" cy="215" r="4.5" fill="#2f9e44"/>
+<text x="754" y="205" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">77</text>
+<text x="754" y="222" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="801" y="205" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">AB</text>
+<text x="801" y="222" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="704" y="235" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="716" cy="249" r="4.5" fill="#d0342c"/>
+<circle cx="716" cy="265" r="4.5" fill="#2f9e44"/>
+<text x="754" y="255" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">6F</text>
+<text x="754" y="272" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="801" y="255" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">AA</text>
+<text x="801" y="272" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="704" y="285" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="716" cy="299" r="4.5" fill="#d0342c"/>
+<circle cx="716" cy="315" r="4.5" fill="#2f9e44"/>
+<text x="754" y="305" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">6E</text>
+<text x="754" y="322" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="801" y="305" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">A9</text>
+<text x="801" y="322" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="704" y="335" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="716" cy="349" r="4.5" fill="#d0342c"/>
+<circle cx="716" cy="365" r="4.5" fill="#2f9e44"/>
+<text x="754" y="355" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">76</text>
+<text x="754" y="372" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="801" y="355" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">A8</text>
+<text x="801" y="372" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="704" y="385" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="716" cy="399" r="4.5" fill="#d0342c"/>
+<circle cx="716" cy="415" r="4.5" fill="#2f9e44"/>
+<text x="754" y="405" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">7E</text>
+<text x="754" y="422" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="801" y="405" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">A7</text>
+<text x="801" y="422" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="704" y="435" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="716" cy="449" r="4.5" fill="#d0342c"/>
+<circle cx="716" cy="465" r="4.5" fill="#2f9e44"/>
+<text x="754" y="455" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">7D</text>
+<text x="754" y="472" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="801" y="455" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">A6</text>
+<text x="801" y="472" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="704" y="485" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="716" cy="499" r="4.5" fill="#d0342c"/>
+<circle cx="716" cy="515" r="4.5" fill="#2f9e44"/>
+<text x="754" y="505" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">75</text>
+<text x="754" y="522" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="801" y="505" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">A5</text>
+<text x="801" y="522" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="704" y="535" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="716" cy="549" r="4.5" fill="#d0342c"/>
+<circle cx="716" cy="565" r="4.5" fill="#2f9e44"/>
+<text x="754" y="555" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">6D</text>
+<text x="754" y="572" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="801" y="555" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">A4</text>
+<text x="801" y="572" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="704" y="585" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="716" cy="599" r="4.5" fill="#d0342c"/>
+<circle cx="716" cy="615" r="4.5" fill="#2f9e44"/>
+<text x="754" y="605" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">6C</text>
+<text x="754" y="622" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="801" y="605" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">A3</text>
+<text x="801" y="622" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="704" y="635" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="716" cy="649" r="4.5" fill="#d0342c"/>
+<circle cx="716" cy="665" r="4.5" fill="#2f9e44"/>
+<text x="754" y="655" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">74</text>
+<text x="754" y="672" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="801" y="655" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">A2</text>
+<text x="801" y="672" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="704" y="685" width="128" height="44" rx="5" fill="#f4f1ea" stroke="#333" stroke-width="1.2"/>
+<circle cx="716" cy="699" r="4.5" fill="#d0342c"/>
+<circle cx="716" cy="715" r="4.5" fill="#2f9e44"/>
+<text x="754" y="705" font-size="17" fill="#111" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">7C</text>
+<text x="754" y="722" font-size="9.5" fill="#777" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">key</text>
+<text x="801" y="705" font-size="17" fill="#1f5fa8" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">A1</text>
+<text x="801" y="722" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp</text>
+<rect x="240" y="391" width="128" height="40" rx="5" fill="#dfe7f2" stroke="#333" stroke-width="1.2"/>
+<text x="304.0" y="408.0" font-size="11.5" fill="#111" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Conference</text>
+<text x="304.0" y="424.0" font-size="13" fill="#111" font-weight="normal" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">6A</text>
+<rect x="384" y="391" width="128" height="40" rx="5" fill="#dfe7f2" stroke="#333" stroke-width="1.2"/>
+<text x="448.0" y="408.0" font-size="11.5" fill="#111" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Transfer</text>
+<text x="448.0" y="424.0" font-size="13" fill="#111" font-weight="normal" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">62</text>
+<rect x="240" y="439" width="128" height="40" rx="5" fill="#dfe7f2" stroke="#333" stroke-width="1.2"/>
+<text x="304.0" y="456.0" font-size="11.5" fill="#111" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Drop</text>
+<text x="304.0" y="472.0" font-size="13" fill="#111" font-weight="normal" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">6B</text>
+<rect x="384" y="439" width="128" height="40" rx="5" fill="#dfe7f2" stroke="#333" stroke-width="1.2"/>
+<text x="448.0" y="456.0" font-size="11.5" fill="#111" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Hold</text>
+<text x="448.0" y="472.0" font-size="13" fill="#111" font-weight="normal" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">63</text>
+<rect x="260" y="503" width="72" height="40" rx="5" fill="#2b2b2b" stroke="#000" stroke-width="1.2"/>
+<text x="282" y="530" font-size="18" fill="#fff" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">1</text>
+<text x="312" y="529" font-size="13" fill="#cfe0f5" font-weight="normal" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">48</text>
+<rect x="342" y="503" width="72" height="40" rx="5" fill="#2b2b2b" stroke="#000" stroke-width="1.2"/>
+<text x="364" y="530" font-size="18" fill="#fff" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">2</text>
+<text x="394" y="529" font-size="13" fill="#cfe0f5" font-weight="normal" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">50</text>
+<rect x="424" y="503" width="72" height="40" rx="5" fill="#2b2b2b" stroke="#000" stroke-width="1.2"/>
+<text x="446" y="530" font-size="18" fill="#fff" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">3</text>
+<text x="476" y="529" font-size="13" fill="#cfe0f5" font-weight="normal" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">58</text>
+<rect x="260" y="551" width="72" height="40" rx="5" fill="#2b2b2b" stroke="#000" stroke-width="1.2"/>
+<text x="282" y="578" font-size="18" fill="#fff" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">4</text>
+<text x="312" y="577" font-size="13" fill="#cfe0f5" font-weight="normal" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">49</text>
+<rect x="342" y="551" width="72" height="40" rx="5" fill="#2b2b2b" stroke="#000" stroke-width="1.2"/>
+<text x="364" y="578" font-size="18" fill="#fff" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">5</text>
+<text x="394" y="577" font-size="13" fill="#cfe0f5" font-weight="normal" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">51</text>
+<rect x="424" y="551" width="72" height="40" rx="5" fill="#2b2b2b" stroke="#000" stroke-width="1.2"/>
+<text x="446" y="578" font-size="18" fill="#fff" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">6</text>
+<text x="476" y="577" font-size="13" fill="#cfe0f5" font-weight="normal" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">59</text>
+<rect x="260" y="599" width="72" height="40" rx="5" fill="#2b2b2b" stroke="#000" stroke-width="1.2"/>
+<text x="282" y="626" font-size="18" fill="#fff" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">7</text>
+<text x="312" y="625" font-size="13" fill="#cfe0f5" font-weight="normal" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">4A</text>
+<rect x="342" y="599" width="72" height="40" rx="5" fill="#2b2b2b" stroke="#000" stroke-width="1.2"/>
+<text x="364" y="626" font-size="18" fill="#fff" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">8</text>
+<text x="394" y="625" font-size="13" fill="#cfe0f5" font-weight="normal" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">52</text>
+<rect x="424" y="599" width="72" height="40" rx="5" fill="#2b2b2b" stroke="#000" stroke-width="1.2"/>
+<text x="446" y="626" font-size="18" fill="#fff" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">9</text>
+<text x="476" y="625" font-size="13" fill="#cfe0f5" font-weight="normal" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">5A</text>
+<rect x="260" y="647" width="72" height="40" rx="5" fill="#2b2b2b" stroke="#000" stroke-width="1.2"/>
+<text x="282" y="674" font-size="18" fill="#fff" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">*</text>
+<text x="312" y="673" font-size="13" fill="#cfe0f5" font-weight="normal" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">4B</text>
+<rect x="342" y="647" width="72" height="40" rx="5" fill="#2b2b2b" stroke="#000" stroke-width="1.2"/>
+<text x="364" y="674" font-size="18" fill="#fff" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">0</text>
+<text x="394" y="673" font-size="13" fill="#cfe0f5" font-weight="normal" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">53</text>
+<rect x="424" y="647" width="72" height="40" rx="5" fill="#2b2b2b" stroke="#000" stroke-width="1.2"/>
+<text x="446" y="674" font-size="18" fill="#fff" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">#</text>
+<text x="476" y="673" font-size="13" fill="#cfe0f5" font-weight="normal" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">5B</text>
+<rect x="240" y="772" width="90" height="40" rx="5" fill="#dfe7f2" stroke="#333" stroke-width="1.2"/>
+<text x="285.0" y="789.0" font-size="11.5" fill="#111" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Recall</text>
+<text x="285.0" y="805.0" font-size="13" fill="#111" font-weight="normal" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">4E</text>
+<rect x="338" y="772" width="90" height="40" rx="5" fill="#dfe7f2" stroke="#333" stroke-width="1.2"/>
+<text x="383.0" y="789.0" font-size="11.5" fill="#111" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Message</text>
+<text x="383.0" y="805.0" font-size="13" fill="#111" font-weight="normal" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">4D</text>
+<rect x="436" y="772" width="90" height="40" rx="5" fill="#ececec" stroke="#333" stroke-width="1.2"/>
+<text x="481.0" y="789.0" font-size="11.5" fill="#111" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">HFAI</text>
+<text x="481.0" y="804.0" font-size="9" fill="#888" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">not reported</text>
+<rect x="534" y="772" width="100" height="40" rx="5" fill="#ececec" stroke="#333" stroke-width="1.2"/>
+<text x="584.0" y="789.0" font-size="11.5" fill="#111" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Microphone</text>
+<text x="584.0" y="804.0" font-size="9" fill="#888" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">not reported</text>
+<rect x="642" y="772" width="110" height="40" rx="5" fill="#dfe7f2" stroke="#333" stroke-width="1.2"/>
+<text x="697.0" y="789.0" font-size="11.5" fill="#111" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Speakerphone</text>
+<text x="697.0" y="805.0" font-size="13" fill="#111" font-weight="normal" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">4C</text>
+<rect x="760" y="772" width="90" height="40" rx="5" fill="#ececec" stroke="#333" stroke-width="1.2"/>
+<text x="805.0" y="789.0" font-size="11.5" fill="#111" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Volume</text>
+<text x="805.0" y="804.0" font-size="9" fill="#888" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">not reported</text>
+<text x="383" y="767" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp 8F</text>
+<text x="697" y="767" font-size="9.5" fill="#1f5fa8" font-weight="normal" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">lamp 8E</text>
+<text x="50" y="745" font-size="10" fill="#555" font-weight="normal" text-anchor="start" font-family="Helvetica, Arial, sans-serif">each lamp button has a</text>
+<text x="50" y="759" font-size="10" fill="#555" font-weight="normal" text-anchor="start" font-family="Helvetica, Arial, sans-serif">red and a green LED</text>
+<circle cx="40" cy="708" r="0" />
+</svg>

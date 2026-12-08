@@ -10,7 +10,7 @@ the framing.
 
 | Item | What |
 |---|---|
-| Control unit | AT&T Merlin 410 with a Feature Package 2 cartridge |
+| Control unit | AT&T MERLIN 410 with a Feature Package 2 cartridge |
 | Phones | BIS-34D (34 buttons, display, speakerphone). BIS-10. A classic 10-button set. A classic 34-button set without display (on the tap once) |
 | Outside lines | Two ports of a modern analog telephone gateway, for test calls |
 | Scope | Digilent Analog Discovery 3, two channels, 400 kS/s for the data pair |
@@ -70,7 +70,7 @@ treat anything attributed to them as **documented**, not checked.
 | Installation Guide, Models 206 and 410 (518-600-000 IS, 1986) | Switches and power limits. No pinout |
 | AT&T System 25 Reference Manual | A different control unit with related phones. Cross-reference only |
 
-None of the four Merlin manuals mentions a display phone. The System 25 manual does, for
+None of the four MERLIN manuals mentions a display phone. The System 25 manual does, for
 its later release. With Feature Package 2 the BIS-34D's display
 appears to be just a clock kept in the phone (**inferred** from silence on the wire and
 in the manuals).
