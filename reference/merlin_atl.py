@@ -8,6 +8,8 @@
 
 Needs only the Python standard library. Everything here restates docs/02 to docs/04;
 if the two ever disagree, the documents are right.
+
+Copyright (c) 2026 Chris Wallace. MIT License, see LICENSE-MIT.
 """
 import sys
 

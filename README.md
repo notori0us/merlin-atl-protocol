@@ -49,3 +49,16 @@ To assist with that, statements generally will carry labels that tell us if we a
 ## Status
 
 Everything here comes from passive capture, and I haven't driven a handset with this yet.
+
+## License
+
+The documentation and figures are licensed under
+[CC BY 4.0](LICENSE). The reference code in `reference/` is licensed under the
+[MIT License](LICENSE-MIT). The AT&T MERLIN masthead image is not covered by either.
+
+## Disclaimer
+
+This is an independent hobby project. It is not affiliated with, endorsed by, or
+supported by AT&T, Lucent, Avaya, or any successor. AT&T and MERLIN are trademarks of
+their respective owners, and the logo above is reproduced from a 1985 AT&T manual only
+to identify the product. Everything here was worked out by observing my own equipment.
