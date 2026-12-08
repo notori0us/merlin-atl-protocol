@@ -1,17 +1,25 @@
-# AT&T Merlin ATL protocol
+# AT&T MERLIN ATL protocol
 
-The signalling between a classic AT&T Merlin control unit (206, 410, 820) and its
-phones, measured on a Merlin 410 with Feature Package 2 and four phone models. MLX
-(Merlin Legend) and 4400 (Magix) phones use other protocols and are not covered.
+This repository contains the ongoing results of a "black box" reverse engineering effort for an AT&T (later Lucent or Avaya) MERLIN telephone. As of writing, that's around 120+ captures and hundreds of thousands of frames.
+
+The signalling between a classic AT&T MERLIN control unit (206, 410, 820) and its
+phones, measured on a MERLIN 410 with Feature Package 2 and four phone models. 
 
 ![Scope trace of one poll: a 24-bit control frame, a 98 microsecond gap, a 24-bit status frame](images/one-poll.svg)
 
-Every 25 ms the control unit sends the phone a 16-bit control word and the phone
-answers with a 16-bit status word. The control word sets a lamp, switches the
-loudspeaker or sounds a ring. The status word reports the hook switch, the T/P switch
-and the key that is down. All call logic is in the control unit. Audio is analog on
-separate pairs.
+Overall, the signaling protocol is quite simple:
+1. Every 25 ms the control unit sends the phone a 16-bit control word and the phone
+answers with a 16-bit status word.
+2. The control word sets a lamp, switches the loudspeaker or sounds a ring.
+3. The status word reports the hook switch, the T/P switch, and the key that is down.
 
+This means MERLIN classic phones have the following properties worth knowing:
+1. All call logic is in the control unit.
+2. Audio is analog on separate pairs.
+3. Essentially all logic, from ring preference (and cadence) to sending DTMF tones, is done by the control unit and not the voice terminal.
+4. The voice terminal is essentially stateless.
+
+Here's a breakdown of the pins:
 | | |
 |---|---|
 | Jack | 8 pins: 1-2 data, 3 = -48 V, 6 = ground, 4-5 speech, 7-8 paging audio |
@@ -35,9 +43,11 @@ separate pairs.
 [Glossary](docs/glossary.md) · [Method and sources](docs/method-and-sources.md) ·
 [Reference code](reference/merlin_atl.py)
 
-## Evidence labels
+## AI Disclosure
 
-Statements are measured in two or more captures unless labelled:
+This was a... tedious exercise. AI tooling was used extensively in scenario modeling and data collection. Manual verification was done in many situations, but I have not indepednently verified _everything_. 
+
+To assist with that, statements generally will carry statemenst that tell us if we actually saw it and verified it or not:
 
 - **Seen once**: measured in a single capture or reading.
 - **Inferred**: concluded from measurements, not measured itself.
@@ -46,5 +56,4 @@ Statements are measured in two or more captures unless labelled:
 
 ## Status
 
-Everything here comes from passive capture of one system. Nothing has been driven by
-home-made hardware yet, so timing tolerances and codes the 410 never sends are untested.
+Everything here comes from passive capture, and I haven't driven a handset with this yet.

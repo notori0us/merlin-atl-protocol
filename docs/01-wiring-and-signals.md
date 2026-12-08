@@ -6,7 +6,7 @@
 a digital link, one is 48 V power, and two are analog audio.
 
 > [!WARNING]
-> Pin 3 sits at **-48 V** against pin 6. Keep signal leads and logic inputs off it.
+> Pin 3 sits at **-48 V** against pin 6. If you're doing any RE yourself, keep the signal leads and logic inputs off it.
 
 ## The station jack
 
@@ -17,21 +17,13 @@ a digital link, one is 48 V power, and two are analog audio.
          data  -48 V  speech gnd  paging
 ```
 
-| Pins | Name here | What it carries |
-|---|---|---|
-| 1, 2 | Data pair | The polled 40 kbit/s link, both directions |
-| 3 | -48 V | Power for the phone |
-| 6 | Ground | Power return, and the reference for the data pair |
-| 4, 5 | Speech pair | One ordinary two-way analog speech circuit. Live only while this phone is on a call, by handset or speakerphone. Carries the far party, your own voice, dial tone, the control unit's tones and touch-tones. Never rings or beeps |
-| 7, 8 | Paging pair | Audio the control unit pushes to the loudspeaker without being asked: the beep and voice of a voice-announced intercom call, and group pages. Also the hands-free reply while the phone's Microphone button is on. Silent during a speakerphone call on an outside line (**seen once** per case) |
-
-> [!NOTE]
-> Pin numbers are as read on the breakout tap used for the measurements. Whether the
-> cords between tap, phone and control unit are straight or reversed was never confirmed,
-> so the numbering could be mirrored (1 ↔ 8) against the jack's own. The pairing is not
-> affected. AT&T's service manual gives the plug's wire colours but no functions
-> (**documented**): 1 white-orange, 2 orange, 3 white-green, 4 blue, 5 white-blue,
-> 6 green, 7 white-brown, 8 brown.
+| Pins | T568B colours | Name here | What it carries |
+|---|---|---|---|
+| 1, 2 | white-orange, orange | Data pair | The polled 40 kbit/s link, both directions |
+| 3 | white-green | -48 V | Power for the phone |
+| 6 | green | Ground | Power return, and the reference for the data pair |
+| 4, 5 | blue, white-blue | Speech pair | One ordinary two-way analog speech circuit. Live only while this phone is on a call, by handset or speakerphone. Carries the far party, your own voice, dial tone, the control unit's tones and touch-tones. Never rings or beeps |
+| 7, 8 | white-brown, brown | Paging pair | Audio the control unit pushes to the loudspeaker without being asked: the beep and voice of a voice-announced intercom call, and group pages. Also the hands-free reply while the phone's Microphone button is on. Silent during a speakerphone call on an outside line (**seen once** per case) |
 
 ## The data pair
 
@@ -103,8 +95,7 @@ connected.
 | Self-test (all lamps, ringing) | 66 to 70 mA | 30 to 33 mA | 30 to 34 mA |
 
 So a phone draws about 1 W idle and up to about 3 W with everything lit. Speaker and
-ringer volume change the load. The BIS-34D's speakerphone figure was taken near minimum
-volume, so its true peak is **unknown**.
+ringer volume change the load.
 
 The feed behaves like about 23 Ω in series, cords and tap included. It is not a plain
 resistor from zero: the first 22 mA cost 0.2 to 0.4 V more than that slope predicts
